@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+<body>
+
+    <div class="weather-container">
+
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Enter city name...">
+            <button id="searchBtn"><i class="fas fa-search"></i></button>
+        </div>
+
+        <div id="loader" class="loader" style="display: none;"></div>
+
+        <div id="error-message" class="error-msg" style="display: none;"></div>
+
+        <div id="weather-card" class="weather-card" style="display: none;">
+            
+            <div class="main-info">
+                <h2 id="cityName">City Name</h2>
+                <p id="weatherDesc">Weather Description</p>
+                <h1 id="temperature">25°C</h1>
+                <i id="weatherIcon" class="fas fa-sun" style="font-size: 48px;"></i> 
+            </div>
+
+            <div class="detail-info">
+                <div class="info-item">
+                    <p>Feels Like</p>
+                    <p id="feelsLike">26°C</p>
+                </div>
+                <div class="info-item">
+                    <p>Humidity</p>
+                    <p id="humidity">70%</p>
+                </div>
+                <div class="info-item">
+                    <p>Wind</p>
+                    <p id="windSpeed">15 km/h</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="app.js"></script> 
+</body>
+</html>
